@@ -2,13 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## SLAM
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes**|Nathan Shankar et.al.|[2612.13533](http://arxiv.org/abs/2612.13533)|null|
+|**2026-12-08**|**Journey Dataset: Connecting Scenes and Motion Along a 400km Walk**|Nedko Savov et.al.|[2612.12714](http://arxiv.org/abs/2612.12714)|null|
+|**2026-12-07**|**The Lunar Underground eXplorer (LUX) Mission Concept**|Gilly Elor et.al.|[2612.11968](http://arxiv.org/abs/2612.11968)|null|
 |**2026-12-07**|**FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery**|Ti Wang et.al.|[2612.11369](http://arxiv.org/abs/2612.11369)|null|
 |**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255](http://arxiv.org/abs/2612.11255)|null|
 |**2026-12-07**|**TSDF Surface Verification in Stereo SLAM**|Artemii Mavlitov et.al.|[2612.11133](http://arxiv.org/abs/2612.11133)|null|
@@ -6407,6 +6410,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496](http://arxiv.org/abs/2612.13496)|null|
+|**2026-12-08**|**CLORB: Augmenting ORB with Self-Generated Global Context**|Masaki Satoh et.al.|[2612.12536](http://arxiv.org/abs/2612.12536)|null|
 |**2026-12-07**|**Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection**|Haojin He et.al.|[2612.05684](http://arxiv.org/abs/2612.05684)|null|
 |**2026-12-02**|**MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs**|Zhiming Wu et.al.|[2612.03910](http://arxiv.org/abs/2612.03910)|null|
 |**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372](http://arxiv.org/abs/2612.01372)|null|
@@ -7841,11 +7846,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Toward Accurate and Generalized Multi-View 3D Object Removal with Diffusion**|Xihao Guo et.al.|[2612.12569](http://arxiv.org/abs/2612.12569)|null|
+|**2026-12-08**|**DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting**|Boyu He et.al.|[2612.12538](http://arxiv.org/abs/2612.12538)|null|
 |**2026-12-07**|**DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion**|Shu Chen et.al.|[2612.10864](http://arxiv.org/abs/2612.10864)|null|
 |**2026-12-07**|**IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids**|Zihang Zhang et.al.|[2612.10270](http://arxiv.org/abs/2612.10270)|null|
 |**2026-12-06**|**3D Consistency Tokens: Explicit Geometric Anchors for Feedforward 3D Gaussian Splatting**|Seungtae Nam et.al.|[2612.09874](http://arxiv.org/abs/2612.09874)|null|
 |**2026-12-05**|**OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling**|Jason Toskov et.al.|[2612.09231](http://arxiv.org/abs/2612.09231)|null|
-|**2026-12-05**|**PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting**|Ke Luo et.al.|[2612.08790](http://arxiv.org/abs/2612.08790)|null|
+|**2026-12-08**|**PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting**|Ke Luo et.al.|[2612.08790](http://arxiv.org/abs/2612.08790)|null|
 |**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Jaehyeok Kim et.al.|[2612.07983](http://arxiv.org/abs/2612.07983)|null|
 |**2026-12-04**|**SDFer: A Feed Forward Signed Distance Function Model**|Vikram Anantha et.al.|[2612.07916](http://arxiv.org/abs/2612.07916)|null|
 |**2026-12-03**|**HeSIV: Heterogeneous System Identification from Videos**|Zhewen Zheng et.al.|[2612.06279](http://arxiv.org/abs/2612.06279)|null|
