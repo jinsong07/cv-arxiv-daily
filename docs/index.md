@@ -9,6 +9,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**TTRG-Planner: A Robust Multi-Story Global Path Planner**|Liam Boyle et.al.|[2612.22667](http://arxiv.org/abs/2612.22667)|null|
+|**2026-12-14**|**SemBridge: Shared Semantic Mapping for Navigation across Heterogeneous Robots**|Yaxuan Wang et.al.|[2612.22314](http://arxiv.org/abs/2612.22314)|null|
+|**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|Qiwei Wang et.al.|[2612.21135](http://arxiv.org/abs/2612.21135)|null|
+|**2026-12-12**|**MonoS6VO: Efficient Mamba-Based Monocular Visual Odometry for Forest Environments**|Lucas B. V. de Cordova et.al.|[2612.20047](http://arxiv.org/abs/2612.20047)|null|
+|**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983](http://arxiv.org/abs/2612.19983)|null|
+|**2026-12-11**|**Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines**|Vlad-Petru Nitu et.al.|[2612.19468](http://arxiv.org/abs/2612.19468)|null|
+|**2026-12-11**|**TokCap: All-in-Tokens Real-Time World-Grounded Video Motion Capture**|Jun Dong et.al.|[2612.19271](http://arxiv.org/abs/2612.19271)|null|
 |**2026-12-11**|**Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry**|Pujith Kachana et.al.|[2612.18840](http://arxiv.org/abs/2612.18840)|null|
 |**2026-12-11**|**Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification**|Siqi Tan et.al.|[2612.17922](http://arxiv.org/abs/2612.17922)|null|
 |**2026-12-10**|**Quantised GBP: Information Theoretic Compression For Multi-Robot Communication**|Tom Yates et.al.|[2612.17096](http://arxiv.org/abs/2612.17096)|null|
@@ -1588,6 +1595,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering**|Tao Cheng et.al.|[2612.22300](http://arxiv.org/abs/2612.22300)|null|
+|**2026-12-14**|**Boltzmann Is All You Need**|Sai T. Reddy et.al.|[2612.22072](http://arxiv.org/abs/2612.22072)|null|
 |**2026-12-11**|**Edge-based Pose Optimization for 3D Foundation Models Revisited**|Mattia D'Urso et.al.|[2612.18375](http://arxiv.org/abs/2612.18375)|null|
 |**2026-12-11**|**Wide Area VISTA Extragalactic Survey (WAVES): photometric redshift catalogue and target selection for spectroscopy**|L. E. Suelves et.al.|[2612.18367](http://arxiv.org/abs/2612.18367)|null|
 |**2026-12-11**|**Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting**|Mahmoud Chick Zaouali et.al.|[2612.17828](http://arxiv.org/abs/2612.17828)|null|
@@ -2711,10 +2720,14 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces**|Patrick Poirson et.al.|[2612.22649](http://arxiv.org/abs/2612.22649)|null|
+|**2026-12-13**|**Efficient Exact-Product Grocery Retrieval with Catalog-Preserving Query Adaptation**|Snehal Singh Tomar et.al.|[2612.20326](http://arxiv.org/abs/2612.20326)|null|
+|**2026-12-12**|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen et.al.|[2612.19983](http://arxiv.org/abs/2612.19983)|null|
+|**2026-12-12**|**Observation-Supported Geometry for Visual Localization with 3D Gaussian Splatting**|Zhaopeng Ma et.al.|[2612.19778](http://arxiv.org/abs/2612.19778)|null|
 |**2026-12-11**|**Uncertainty-Guided Path Planning for Robust Underwater Localization**|Zibin Lin et.al.|[2612.18633](http://arxiv.org/abs/2612.18633)|null|
 |**2026-12-10**|**Shared Vision, Simple Decoding: A Strong Brain-to-Image Baseline**|Yimeng Zhang et.al.|[2612.16287](http://arxiv.org/abs/2612.16287)|null|
 |**2026-12-09**|**SEAL: A Single-Event Architecture for In-Sensor Visual Localization**|Ryan Hou et.al.|[2612.14425](http://arxiv.org/abs/2612.14425)|null|
-|**2026-12-09**|**CausalViT: A Native Causal Vision Encoder at Million-Token Scale**|Muxi Diao et.al.|[2612.11463](http://arxiv.org/abs/2612.11463)|null|
+|**2026-12-14**|**CausalViT: A Native Causal Vision Encoder at Million-Token Scale**|Muxi Diao et.al.|[2612.11463](http://arxiv.org/abs/2612.11463)|null|
 |**2026-12-07**|**Refining Noisy Textual Modifiers for Cultural Heritage Composed Image Retrieval with Multimodal Large Language Models**|Fan Xu et.al.|[2612.11049](http://arxiv.org/abs/2612.11049)|null|
 |**2026-12-06**|**CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking**|Jiawen Wen et.al.|[2612.09833](http://arxiv.org/abs/2612.09833)|null|
 |**2026-12-06**|**Precision-Weighted Visual-Language Reranking for Visual Place Recognition: A Controlled Evaluation**|Azwad Raza Chowdhury et.al.|[2612.09360](http://arxiv.org/abs/2612.09360)|null|
@@ -7867,6 +7880,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting**|Mahtab Dahaghin et.al.|[2612.22321](http://arxiv.org/abs/2612.22321)|null|
+|**2026-12-14**|**Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification**|Yusong Qin et.al.|[2612.21400](http://arxiv.org/abs/2612.21400)|null|
 |**2026-12-10**|**NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction**|Qingde Li et.al.|[2612.16721](http://arxiv.org/abs/2612.16721)|null|
 |**2026-12-09**|**HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices**|Sewoong Park et.al.|[2612.14477](http://arxiv.org/abs/2612.14477)|null|
 |**2026-12-08**|**Toward Accurate and Generalized Multi-View 3D Object Removal with Diffusion**|Xihao Guo et.al.|[2612.12569](http://arxiv.org/abs/2612.12569)|null|
