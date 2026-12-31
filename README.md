@@ -1,4 +1,4 @@
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -17,6 +17,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Seeing Is Not Believing: Object Permanence for Online Zero-Shot 3D Segmentation in a Changing World**|Yuanyang Zhang et.al.|[2612.47963](http://arxiv.org/abs/2612.47963)|null|
 |**2026-12-29**|**Event-based Optical Flow Using Spatio-temporal Registration**|Zhichao Li et.al.|[2612.46195](http://arxiv.org/abs/2612.46195)|null|
 |**2026-12-29**|**Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction**|Yi Huang et.al.|[2612.46116](http://arxiv.org/abs/2612.46116)|null|
 |**2026-12-29**|**OSM-VSLAM: A General OpenStreetMap-Aided Framework for On-Road Stereo Visual SLAM**|Lingtong Zhong et.al.|[2612.46086](http://arxiv.org/abs/2612.46086)|null|
@@ -1634,12 +1635,15 @@
 |**2021-10-03**|**Quadrotor Control on $SU(2)\times R^3$ with SLAM Integration**|Marcus Greiff et.al.|[2110.01099](http://arxiv.org/abs/2110.01099)|null|
 |**2021-10-02**|**Online Incremental Non-Gaussian Inference for SLAM Using Normalizing Flows**|Qiangqiang Huang et.al.|[2110.00876](http://arxiv.org/abs/2110.00876)|**[link](https://github.com/marineroboticsgroup/nf-isam)**|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## SFM
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction**|Sourav Ghosh et.al.|[2612.48892](http://arxiv.org/abs/2612.48892)|null|
+|**2026-12-30**|**Lightning-GS: Geometry-Guided LiDAR-Camera 3D Gaussian Splatting for Novel View Synthesis**|Yang Liu et.al.|[2612.48734](http://arxiv.org/abs/2612.48734)|null|
+|**2026-12-30**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553](http://arxiv.org/abs/2612.47553)|null|
 |**2026-12-28**|**Spin Waves in Dipolarly Coupled Synthetic Magnetic Nanostripes**|Sara Memarzadeh et.al.|[2612.45516](http://arxiv.org/abs/2612.45516)|null|
 |**2026-12-28**|**Inferring Purpose from Visual Gaze**|John K. Tsotsos et.al.|[2612.45369](http://arxiv.org/abs/2612.45369)|null|
 |**2026-12-28**|**Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second**|Hao Xuan Zhang et.al.|[2612.45186](http://arxiv.org/abs/2612.45186)|null|
@@ -2780,14 +2784,16 @@
 |**2021-08-29**|**Solving Viewing Graph Optimization for Simultaneous Position and Rotation Registration**|Seyed-Mahdi Nasiri et.al.|[2108.12876](http://arxiv.org/abs/2108.12876)|null|
 |**2021-08-23**|**Burst Imaging for Light-Constrained Structure-From-Motion**|Ahalya Ravendran et.al.|[2108.09895](http://arxiv.org/abs/2108.09895)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Visual Localization
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**S $^2$ VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference**|Yongzhao Sun et.al.|[2612.48060](http://arxiv.org/abs/2612.48060)|null|
+|**2026-12-30**|**From Events to Places: Learning to Localize with Events in RGB Maps**|Xingyu Shao et.al.|[2612.47977](http://arxiv.org/abs/2612.47977)|null|
 |**2026-12-29**|**RegICL: In-Context Robot Learning with Region-Level Retrieval**|Ningwei Bai et.al.|[2612.46574](http://arxiv.org/abs/2612.46574)|null|
-|**2026-12-28**|**MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval**|Yihang Zou et.al.|[2612.45107](http://arxiv.org/abs/2612.45107)|null|
+|**2026-12-30**|**MontageBridge: Test-Time Neural Response Harmonization for Cross-Dataset EEG-to-Image Retrieval**|Yihang Zou et.al.|[2612.45107](http://arxiv.org/abs/2612.45107)|null|
 |**2026-12-28**|**GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization**|Mengfan He et.al.|[2612.44997](http://arxiv.org/abs/2612.44997)|null|
 |**2026-12-27**|**Rule-Faithful Schema Filling for Subject-Aware Distractor Localization**|Cao-Tri Nguyen et.al.|[2612.43666](http://arxiv.org/abs/2612.43666)|null|
 |**2026-12-26**|**CARL: Learning Calibratable EEG Representations for Cross-Subject EEG-to-Image Retrieval**|Lukun Wu et.al.|[2612.42712](http://arxiv.org/abs/2612.42712)|null|
@@ -5953,7 +5959,7 @@
 |**2021-09-09**|**CrowdDriven: A New Challenging Dataset for Outdoor Visual Localization**|Ara Jafarzadeh et.al.|[2109.04527](http://arxiv.org/abs/2109.04527)|null|
 |**2021-09-09**|**Keeping an Eye on Things: Deep Learned Features for Long-Term Visual Localization**|Mona Gridseth et.al.|[2109.04041](http://arxiv.org/abs/2109.04041)|**[link](https://github.com/utiasasrl/deep_learned_visual_features)**|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Keypoint Detection
 
@@ -6537,12 +6543,13 @@
 |**2021-08-31**|**A Novel Dataset for Keypoint Detection of quadruped Animals from Images**|Prianka Banik et.al.|[2108.13958](http://arxiv.org/abs/2108.13958)|**[link](https://github.com/prinik/awa-pose)**|
 |**2021-08-27**|**A Matching Algorithm based on Image Attribute Transfer and Local Features for Underwater Acoustic and Optical Images**|Xiaoteng Zhou et.al.|[2108.12151](http://arxiv.org/abs/2108.12151)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Image Matching
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**S $^2$ VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference**|Yongzhao Sun et.al.|[2612.48060](http://arxiv.org/abs/2612.48060)|null|
 |**2026-12-27**|**3DPoV: Improving 3D understanding via Patch Ordering on Videos**|Ioana Simion et.al.|[2612.43730](http://arxiv.org/abs/2612.43730)|null|
 |**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|null|
 |**2026-12-21**|**One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training**|Syed Mohammed Danish et.al.|[2612.35491](http://arxiv.org/abs/2612.35491)|null|
@@ -7986,16 +7993,19 @@
 |**2021-08-27**|**Matching Underwater Sonar Images by the Learned Descriptor Based on Style Transfer Method**|Xiaoteng Zhou et.al.|[2108.12072](http://arxiv.org/abs/2108.12072)|null|
 |**2021-08-26**|**Efficient Joint Object Matching via Linear Programming**|Antonio De Rosa et.al.|[2108.11911](http://arxiv.org/abs/2108.11911)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## NeRF
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Weight-Space 3D Object Localization on Real-World NeRFs**|Azeez Abdikarim et.al.|[2612.49149](http://arxiv.org/abs/2612.49149)|null|
+|**2026-12-30**|**Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images**|Duy-Khanh Ngo et.al.|[2612.47945](http://arxiv.org/abs/2612.47945)|null|
+|**2026-12-30**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553](http://arxiv.org/abs/2612.47553)|null|
 |**2026-12-29**|**VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering**|Zhijie Zheng et.al.|[2612.45778](http://arxiv.org/abs/2612.45778)|null|
 |**2026-12-28**|**Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second**|Hao Xuan Zhang et.al.|[2612.45186](http://arxiv.org/abs/2612.45186)|null|
 |**2026-12-28**|**SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds**|Luis Denninger et.al.|[2612.45159](http://arxiv.org/abs/2612.45159)|null|
-|**2026-12-28**|**Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields**|Kohsuke Ide et.al.|[2612.44466](http://arxiv.org/abs/2612.44466)|null|
+|**2026-12-30**|**Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields**|Kohsuke Ide et.al.|[2612.44466](http://arxiv.org/abs/2612.44466)|null|
 |**2026-12-26**|**TraNeRF: Fast Transmittance-Based Rendering of Neural Radiance Fields**|Mohammad Ali Moghimi et.al.|[2612.42674](http://arxiv.org/abs/2612.42674)|null|
 |**2026-12-23**|**Sampling by Target-Neighborhood Sensitivity for Accelerated Implicit Neural Representations**|Wei Zuo et.al.|[2612.38443](http://arxiv.org/abs/2612.38443)|null|
 |**2026-12-22**|**3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis**|Suhyeon Ha et.al.|[2612.37198](http://arxiv.org/abs/2612.37198)|null|
@@ -9969,7 +9979,7 @@
 |**2022-07-29**|**Neural Density-Distance Fields**|Itsuki Ueda et.al.|[2207.14455](http://arxiv.org/abs/2207.14455)|**[link](https://github.com/ueda0319/neddf)**|
 |**2022-07-27**|**Is Attention All NeRF Needs?**|Mukund Varma T et.al.|[2207.13298](http://arxiv.org/abs/2207.13298)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
